@@ -1012,6 +1012,5 @@
     }
   ],
   "format": 6,
-  "function_header_format": 0,
-  "source": "ghidra://127.0.0.1:13100/mn4live"
+  "function_header_format": 0
 }
